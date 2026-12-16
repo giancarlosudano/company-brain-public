@@ -74,6 +74,10 @@ h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-t
 .stato.interno { color: var(--interno); background: var(--interno-tenue); }
 .card h3 { margin: 2px 0 0; font-size: 19px; letter-spacing: -.01em; }
 .card p { margin: 0; color: var(--tenue); font-size: 15px; text-wrap: pretty; }
+.video { list-style: none; margin: 8px 0 0; padding: 10px 0 0; border-top: 1px solid var(--bordo); display: grid; gap: 4px; font-size: 14px; color: var(--tenue); }
+.video .titolo { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.video a { color: var(--accento); font-weight: 600; text-decoration: none; }
+.video a:hover { text-decoration: underline; }
 .azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
 .pulsante { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 9px; font-weight: 650; font-size: 14px; text-decoration: none; border: 1px solid var(--bordo); background: var(--superficie); color: var(--accento); }
 .pulsante.primario { background: var(--accento); border-color: var(--accento); color: var(--fondo); }
@@ -141,6 +145,7 @@ footer a { color: inherit; }
           <h3>First Mission</h3>
           <p>Il primo volume del fumetto come short drama, in inglese. Personaggi e voci sono generati con l’AI.</p>
           <div class="azioni"><a class="pulsante primario" href="https://all-you-need-is-companybrain.com/movie#lang=it">Guarda</a><button class="copia" type="button">Copia link</button></div>
+          <ul class="video"><li class="titolo">Su YouTube</li><li><a href="https://youtu.be/K5E8LKlcO4s" target="_blank" rel="noopener">Film completo</a> · inglese, 6 min</li><li><a href="https://youtu.be/HAexJ3qMcMc" target="_blank" rel="noopener">Versione breve</a> · inglese con sottotitoli, 4 min e mezzo</li><li><a href="https://youtu.be/JRUGnfBcD7U" target="_blank" rel="noopener">Versione breve</a> · doppiata in italiano, 4 min e mezzo</li></ul>
         </div>
       </article>
       <article class="card">
